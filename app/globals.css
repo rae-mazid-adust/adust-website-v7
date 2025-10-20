@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply text-gray-900 bg-white; }
+a { @apply text-adust-blue; }
+.container { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.section { @apply py-12; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-5 py-3 border border-transparent bg-adust-blue text-white hover:opacity-90 transition; }
+.btn-outline { @apply inline-flex items-center justify-center rounded-xl px-5 py-3 border text-adust-blue border-adust-blue hover:bg-adust-blue hover:text-white transition; }
+.badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium bg-blue-50 text-adust-blue border border-blue-100; }
+.card { @apply rounded-2xl border bg-white shadow-sm; }
